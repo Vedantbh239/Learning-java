@@ -7,7 +7,7 @@ public class addition {
         System.out.println("Addition of two numbers is : "+sum);
     }}
     class arithmatic{
-        int multiply=1;
+        
         arithmatic(){
             System.out.println("Inside default constructor");
         }
